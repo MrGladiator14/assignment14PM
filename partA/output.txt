@@ -1,0 +1,64 @@
+bryson@bryson-Nitro-15:~/dev/week-3/assignment14PM$ mysql -u root -p1234 < /home/bryson/dev/week-3/assignment14PM/sql_operations.sql
+mysql: [Warning] Using a password on the command line interface can be insecure.
+category_name   order_date      daily_revenue   cumulative_revenue
+Books   2023-01-18      149.97  149.97
+Books   2023-01-25      39.98   189.95
+Books   2023-03-05      99.98   289.93
+Books   2023-03-12      59.97   349.90
+Books   2023-04-15      99.98   449.88
+Clothing        2023-01-05      59.98   59.98
+Clothing        2023-01-12      79.99   139.97
+Clothing        2023-02-02      89.97   229.94
+Clothing        2023-02-10      159.98  389.92
+Clothing        2023-03-05      119.96  509.88
+Clothing        2023-03-12      79.99   589.87
+Clothing        2023-04-02      59.98   649.85
+Clothing        2023-04-10      239.97  889.82
+Electronics     2023-01-05      999.99  999.99
+Electronics     2023-01-12      699.99  1699.98
+Electronics     2023-01-18      999.99  2699.97
+Electronics     2023-01-25      1399.98 4099.95
+Electronics     2023-02-15      999.99  5099.94
+Electronics     2023-02-20      699.99  5799.93
+Electronics     2023-03-18      1999.98 7799.91
+Electronics     2023-03-25      699.99  8499.90
+Electronics     2023-04-15      999.99  9499.89
+Home & Garden   2023-02-02      89.99   89.99
+Home & Garden   2023-02-10      149.99  239.98
+Home & Garden   2023-03-18      89.99   329.97
+Home & Garden   2023-03-25      299.98  629.95
+Sports  2023-02-15      199.99  199.99
+Sports  2023-02-20      59.98   259.97
+Sports  2023-04-02      199.99  459.96
+Sports  2023-04-10      29.99   489.95
+customer_name   city    total_revenue   revenue_rank
+Edward Norton   Chicago 1279.93 1
+Fiona Green     Chicago 309.97  2
+George Hill     Houston 1199.98 1
+Helen Troy      Houston 759.97  2
+Diana Prince    Los Angeles     1709.92 1
+Charlie Brown   Los Angeles     1409.93 2
+Alice Johnson   New York        3149.94 1
+Bob Smith       New York        1779.95 2
+Ivan Drago      Phoenix 219.94  1
+Julia Roberts   Phoenix 139.96  2
+month   monthly_revenue prev_month_revenue      mom_growth_percent      growth_flag
+2023-01 4429.87 NULL    NULL    N/A
+2023-02 2449.88 4429.87 -44.70  ⚠️ DECLINE > 5%
+2023-03 3449.84 2449.88 40.82   ✅ OK
+2023-04 1629.90 3449.84 -52.75  ⚠️ DECLINE > 5%
+department_name dept_avg_salary min_dept_salary company_avg_salary      min_above_avg_percent
+Engineering     96000.000000    88000.00        81545.454545    7.92
+Finance 88500.000000    85000.00        81545.454545    4.24
+department_name employee_name   second_highest_salary
+Engineering     Mike Johnson    95000.00
+Finance Lisa Anderson   85000.00
+HR      Amy Taylor      65000.00
+Marketing       Emily Davis     68000.00
+Sales   John Smith      75000.00
+department_name employee_name   second_highest_salary
+Engineering     Mike Johnson    95000.00
+Finance Lisa Anderson   85000.00
+HR      Amy Taylor      65000.00
+Marketing       Emily Davis     68000.00
+Sales   John Smith      75000.00

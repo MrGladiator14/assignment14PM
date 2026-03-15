@@ -1,0 +1,46 @@
+bryson@bryson-Nitro-15:~/dev/week-3/assignment14PM$ mysql -u root -p1234 < /home/bryson/dev/week-3/assignment14PM/partD.sql
+mysql: [Warning] Using a password on the command line interface can be insecure.
+test_name
+=== QUESTION 1: CUSTOMER CHURN ANALYSIS ===
+subscription_month      total_subscriptions     early_cancellations     churn_percentage
+2024-01-01      5       3       60.00
+2024-02-01      5       3       60.00
+test_name
+--- Common Mistake Test (Q1) ---
+month   total   early_cancel
+2024-01-01      5       3
+2024-02-01      5       3
+test_name
+=== QUESTION 2: EMPLOYEE PERFORMANCE RANKING ===
+employee_id     name    department_id   total_sales     department_average      performance_score
+1       Alice   1       4500.00 3100.00 1.03
+2       Bob     1       3000.00 3100.00 -0.07
+3       Charlie 1       1800.00 3100.00 -0.96
+4       Diana   2       7500.00 6066.67 1.06
+5       Eve     2       5900.00 6066.67 -0.12
+6       Frank   2       4800.00 6066.67 -0.93
+7       Grace   3       2950.00 2733.33 1.07
+8       Henry   3       2700.00 2733.33 -0.16
+9       Ivy     3       2550.00 2733.33 -0.91
+test_name
+--- Common Mistake Test (Q2) - ROW_NUMBER vs RANK ---
+method  employee_id     name    department_id   total_sales     rank_value
+ROW_NUMBER results:     1       Alice   1       4500.00 1
+ROW_NUMBER results:     2       Bob     1       3000.00 2
+ROW_NUMBER results:     3       Charlie 1       1800.00 3
+RANK results:   1       Alice   1       4500.00 1
+RANK results:   2       Bob     1       3000.00 2
+RANK results:   3       Charlie 1       1800.00 3
+test_name
+=== QUESTION 3: STOCK PRICE ANALYSIS ===
+symbol  price_date      closing_price   moving_avg_7_day        moving_avg_30_day       price_status
+GOOGL   2024-01-10      2900.00 2851.43 2839.00 PRICE_SPIKE
+test_name
+--- Common Mistake Test (Q3) - RANGE vs ROWS ---
+price_date      closing_price   moving_avg_rows moving_avg_range
+2024-01-01      150.00  150.00  150.00
+2024-01-02      152.50  151.25  151.25
+2024-01-03      155.00  152.50  152.50
+2024-01-04      153.00  153.50  153.50
+2024-01-05      158.00  155.33  155.33
+bryson@bryson-Nitro-15:~/dev/week-3/assignment14PM$ 
